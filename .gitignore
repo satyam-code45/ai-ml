@@ -1,0 +1,40 @@
+/.venv
+__pycache__/
+.ipynb_checkpoints/
+# Python bytecode
+*.py[cod]
+# Jupyter Notebook checkpoints and outputs
+*.ipynb
+.ipynb_checkpoints/
+# Data files
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.npy
+*.npz
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+# Environment files
+env/
+.env
+.env.*
+# Logs
+*.log
+logs/
+# Results and outputs
+output/
+results/
+# System files
+.DS_Store
+Thumbs.db
+# VS Code
+.vscode/
